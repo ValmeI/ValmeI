@@ -15,9 +15,16 @@
 
 ### 💼 Professional Experience
 
+**Data Platform & Pipelines**
 - **Pipeline Orchestration** — 50+ Airflow DAGs for analytics, reporting, and fraud detection
 - **Dimensional Modelling** — dbt + Snowflake with incremental loads across multi-source systems
+- **ETL Framework** — Multi-database ETL engine (MS SQL Server, PostgreSQL, MySQL → Snowflake) with CDC, schema validation, and column transformations
 - **Big Data Processing** — EMR / Spark for large-scale data quality and transformations
+
+**Production Services & Monitoring**
+- **Collection Management Platform** — Multi-module system integrating payment processing, document uploads, dispute handling, and account management via REST APIs — deployed across EC2 with Slack monitoring
+- **Automated Payment Retry Service** — Snowflake-driven retry logic with XML/SOAP API integration and real-time failure alerting
+- **DPD Calculation Engine** — Multi-threaded Days Past Due computation with parallel query execution against Snowflake
 - **Production Monitoring** — Real-time Slack alerting for data drift, operational health, and anomaly detection
 - **Data Validation** — Cross-database consistency checks between PostgreSQL and Snowflake
 
