@@ -16,7 +16,7 @@
 ### 💼 Professional Experience
 
 **Data Platform & Pipelines**
-- **Pipeline Orchestration** — 50+ Airflow DAGs for analytics, reporting, and fraud detection
+- **Pipeline Orchestration** — Airflow DAGs for analytics, reporting, and fraud detection
 - **Dimensional Modelling** — dbt + Snowflake with incremental loads across multi-source systems
 - **ETL Framework** — Multi-database ETL engine (MS SQL Server, PostgreSQL, MySQL → Snowflake) with CDC, schema validation, and column transformations
 - **Big Data Processing** — EMR / Spark for large-scale data quality and transformations
