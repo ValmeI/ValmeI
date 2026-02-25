@@ -15,7 +15,11 @@
 
 ### 💼 Professional Experience
 
-Data Engineer in fintech — designing and operating the full data stack: pipeline orchestration with **Airflow**, dimensional modelling with **dbt + Snowflake**, large-scale processing on **EMR/Spark**, and production monitoring systems.
+- **Pipeline Orchestration** — 50+ Airflow DAGs for analytics, reporting, and fraud detection
+- **Dimensional Modelling** — dbt + Snowflake with incremental loads across multi-source systems
+- **Big Data Processing** — EMR / Spark for large-scale data quality and transformations
+- **Production Monitoring** — Real-time Slack alerting for data drift, operational health, and anomaly detection
+- **Data Validation** — Cross-database consistency checks between PostgreSQL and Snowflake
 
 ---
 
@@ -46,5 +50,5 @@ Data Engineer in fintech — designing and operating the full data stack: pipeli
 
 ### 🔗 Connect with Me
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ignar-valme/)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ignar-valme-5839a1147/)
 [![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/ValmeI)
