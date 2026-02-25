@@ -6,7 +6,7 @@
 ---
 
 - 🏗️ Building and maintaining **data platforms** — from ingestion to analytics-ready models
-- 📊 Designing **dimensional models** with dbt and orchestrating pipelines with **Apache Airflow**
+- 📊 Orchestrating **data pipelines** with **Apache Airflow** and transforming data with **dbt**
 - ☁️ Working daily with **AWS** (S3, DMS, Kinesis, Lambda, EMR) and **Snowflake**
 - 🤖 Exploring **AI agents** and LLM-powered tools for data & home automation
 - 🔧 Automating everything I can — from **IoT devices** to video downloaders
