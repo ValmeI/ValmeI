@@ -13,30 +13,19 @@
 
 ---
 
-### 💼 What I Do at Work
+### 💼 Professional Experience
 
-At a fintech company, I build and maintain the core data infrastructure:
-
-- **Apache Airflow** — 50+ DAGs orchestrating consumer lending analytics, reporting, and fraud detection
-- **dbt + Snowflake** — Dimensional modelling with incremental loads, surrogate keys, and multi-source systems
-- **AWS EMR / Spark** — Large-scale data processing and quality checks
-- **Production Monitoring** — Real-time alerting systems (Slack-integrated) for withdrawal spikes, data drift, and operational health
-- **Data Validation** — Cross-database consistency checks between PostgreSQL and Snowflake
+Data Engineer in fintech — designing and operating the full data stack: pipeline orchestration with **Airflow**, dimensional modelling with **dbt + Snowflake**, large-scale processing on **EMR/Spark**, and production monitoring systems.
 
 ---
 
-### 🚀 Personal Projects
+### 🚀 Projects
 
 | Project | Description |
 |---------|-------------|
+| [**home-network-agent**](https://github.com/ValmeI/home-network-agent) | AI agent that reasons over home network DNS telemetry — LLM-powered threat analysis with feedback loops and audit logging |
+| [**nba-player-similarity**](https://github.com/ValmeI/nba-player-similarity) | Full-stack app (FastAPI + Streamlit) comparing NBA players using vector search, radar charts, and natural language queries |
 | [**postgreSQL-S3-pipeline**](https://github.com/ValmeI/postgreSQL-S3-pipeline) | Real-time CDC pipeline using AWS DMS, Kinesis, Lambda & RDS |
-| [**AWS-RabbitMQ**](https://github.com/ValmeI/AWS-RabbitMQ) | Send/receive RabbitMQ messages with AWS and upload to S3 |
-| [**home-network-agent**](https://github.com/ValmeI/home-network-agent) | AI agent that reasons over home network DNS telemetry |
-| [**nba-player-similarity**](https://github.com/ValmeI/nba-player-similarity) | Compare NBA players using advanced similarity algorithms |
-| [**shelly-automation**](https://github.com/ValmeI/shelly-automation) | Local sunrise/sunset automation for Shelly Gen 3 IoT devices |
-| [**err_downloader**](https://github.com/ValmeI/err_downloader) | Download videos from ERR (Estonian public broadcasting) API |
-| [**Komfovent_Ventilation**](https://github.com/ValmeI/Komfovent_Ventilation) | Extract data from local Komfovent ventilation systems |
-| [**Amazon_price_getter**](https://github.com/ValmeI/Amazon_price_getter) | Scrape Amazon prices and send alerts |
 
 ---
 
@@ -59,9 +48,3 @@ At a fintech company, I build and maintain the core data infrastructure:
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ignar-valme/)
 [![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/ValmeI)
-
----
-
-<p align="center">
- <img src="https://github-readme-stats.vercel.app/api?username=ValmeI&show_icons=true&theme=default&hide_border=true" alt="GitHub Stats" />
-</p>
