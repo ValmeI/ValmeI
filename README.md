@@ -1,6 +1,6 @@
 <h1 align="center">Hey, I'm Ignar 👋</h1>
 <p align="center">
- 🛠️ Data Engineer | 🐍 Python Developer | ☁️ Cloud & Data Platform Builder
+ 🛠️ Data Engineer | 🐍 Python Developer | 🤖 AI Tinkerer
 </p>
 
 ---
@@ -21,12 +21,9 @@
 - **ETL Framework** — Multi-database ETL engine (MS SQL Server, PostgreSQL, MySQL → Snowflake) with CDC, schema validation, and column transformations
 - **Big Data Processing** — EMR / Spark for large-scale data quality and transformations
 
-**Production Services & Monitoring**
+**Production Services**
 - **Collection Management Platform** — Multi-module system integrating payment processing, document uploads, dispute handling, and account management via REST APIs — deployed across EC2 with Slack monitoring
-- **Automated Payment Retry Service** — Snowflake-driven retry logic with XML/SOAP API integration and real-time failure alerting
 - **DPD Calculation Engine** — Multi-threaded Days Past Due computation with parallel query execution against Snowflake
-- **Production Monitoring** — Real-time Slack alerting for data drift, operational health, and anomaly detection
-- **Data Validation** — Cross-database consistency checks between PostgreSQL and Snowflake
 
 ---
 
